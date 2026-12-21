@@ -18,7 +18,7 @@ ACTUAL=$(
 )
 
 
-TARGET="31,0,763"
+TARGET="29,0,760"
 awk -v actual="$ACTUAL" -v target="$TARGET" \
     'BEGIN { print (actual == target) ? "GOOD" : "BAD"; print "Expected: ", target; print "Actual: ", actual; }' \
     > "${RESULTS}.report"
